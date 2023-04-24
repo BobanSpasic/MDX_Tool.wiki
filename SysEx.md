@@ -65,7 +65,7 @@ Yamaha V50/DX11/TX81z
 
 ### What the heck is VCED, and what is a VMEM? 
 DX7 voice has 155 parameters (well, 156, but one won't be transmitted). With the addition of the SysEx header and footer, that were 163 bytes. Not too much data to transmit over MIDI.
-But, 32 voices (32x155+8 = 4968 bytes) - that is some more data, and there is enough chances to catch some interference from some other signals in cables - e.g. the transmission could get corrupted.
+But, 32 voices (32x155+8 = 4968 bytes) - that is some more data, and there is enough chances to catch some interference from some other signals in cables - e.g. the transmission could get corrupted.  
 Yamaha came with two solutions:
 - there is a checksum byte in the message
 - the data could be a little bit compressed to take some less space
