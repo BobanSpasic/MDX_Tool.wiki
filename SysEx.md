@@ -81,7 +81,8 @@ What is the Edit buffer? Let's say, you have a voice in RAM, and you want to cha
 The first DX7 (aka Mark I) supported just VCED/VMEM. DX7II (Mark II) had some additional parameters for voices. In order to maintain the compatibility, DX7II had VCED/VMEM, and additional parameters are transmitted as a separate dump ACED/AMEM (A - additional).  
 PCED/PMEM (P - Performance) are the DX7II performance data.
 
-For 4-OP series (TX81z, DX11 etc.) there is a bit more to the story. DX21 had the VCED, TX81z added some more = ACED, DX11 added even more = ACED2, V50 added even more = ACED3.
+For 4-OP series (TX81z, DX11 etc.) there is a bit more to the story.  
+DX21 had the VCED, TX81z added some more = ACED, DX11 added even more = ACED2, V50 added even more = ACED3.  
 So, a Yamaha V50 voice is VCED+ACED+ACED2+ACED3. Simple as that...
 
 ### Checksum byte
