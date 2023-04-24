@@ -77,6 +77,13 @@ So, VCED is the uncompressed form, and the VMEM is the "compressed" form.
 VCED means **V**oi**C**e**ED**it, and VMEM - **V**oice **MEM**ory. It means, VCED is used to transmit the Edit buffer, and VMEM is used to transmit the whole memory (32 voices).  
 What is the Edit buffer? Let's say, you have a voice in RAM, and you want to change some parameters. As soon you begin with the editing, you do not edit the original voice in RAM - you are working on a copy in Edit buffer. The editing will be saved to the RAM when you save your voice.  
 
+### And what about the AMEM, PMEM? 
+The first DX7 (aka Mark I) supported just VCED/VMEM. DX7II (Mark II) had some additional parameters for voices. In order to maintain the compatibility, DX7II had VCED/VMEM, and additional parameters are transmitted as a separate dump ACED/AMEM (A - additional).
+PCED/PMEM (P - Performance).
+
+For 4-OP series (TX81z, DX11 etc.) there is a bit more to the story. DX21 had the VCED, TX81z added some more = ACED, DX11 added even more = ACED2, V50 added even more = ACED3.
+So, a Yamaha V50 voice is VCED+ACED+ACED2+ACED3. Simple as that...
+
 ### Checksum byte
 The byte before the ending $F7 is the checksum byte. The calculation of the checksum was a mystery for a long time, but this world is full of smart guys, and one of them got the calculation solved.
 The following Pascal-code is for calculating the checksum for a VCED(same formula applies to VMEM):
