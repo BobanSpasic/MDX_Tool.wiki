@@ -32,8 +32,8 @@ At the end of the message, we have **checksum and $F7**.
     where bulk means 32x or 64x
 
 ### Yamaha universal dump  
-As it was clear, that there won't be enough f-numbers for all the Yamaha keyboards, Yamaha came with the Universal dump (which isn't quite universal...).
-This one means, that there is a second **f**-parameter inside the message body, which is allows some more space for more kinds of dumps.
+As it was clear, that there won't be enough f-numbers for all the Yamaha keyboards, Yamaha came with the Universal dump (which isn't quite universal...).  
+This one means, that there is a second **f**-parameter inside the message body, which allows some more space for more kinds of dumps.
 So, that second descriptor, inside the message body, is a string of 10 chars.
 Here are some examples (the underscores are spaces) inclusive data length and a description:
 ```
