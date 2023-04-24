@@ -28,7 +28,7 @@ At the end of the message, we have **checksum and $F7**.
 - f=7 -
 - f=8 -
 - f=9 - bulk voice DX7/DX9 - VMEM
-- f=7E - Yamaha universal dump (description follows)
+- f=7E - Yamaha universal dump (description follows)  
     where bulk means 32x or 64x
 
 ### Yamaha universal dump  
