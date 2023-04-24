@@ -89,8 +89,8 @@ So, a Yamaha V50 voice is VCED+ACED+ACED2+ACED3. Simple as that...
 The byte before the ending $F7 is the checksum byte. The calculation of the checksum was a mystery for a long time, but this world is full of smart guys, and one of them got the calculation solved.  
 The following Pascal-code is for calculating the checksum for a VCED (same formula applies to VMEM):
 ```
-checksum := 0;
-for counter := 0 to 155 do
+checksum := 0;                                              //initialize the variable
+for counter := 0 to 155 do                                  //get the summ of all the parameters
   checksum := checksum + data[counter];
-checksum := ((not (checksum and 255)) and 127) + 1;
+checksum := ((not (checksum and 255)) and 127) + 1;         //apply magic formula
 ```
