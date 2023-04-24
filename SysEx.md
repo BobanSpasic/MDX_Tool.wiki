@@ -9,7 +9,7 @@ For Yamaha DX-series, we have the following bytes at the beginning of the messag
 **$F0, 3, sc, f, msb, lsb,** where
 - **sc** is a combination of two information - **s** and **c** in following bits **0ssscccc**. This means - the most significant bit is always 0, the next 3 bits are for **s** parameter (3 bits can store the values 0 to 7), and the last 4 bits are for **c** - MIDI-channel.
 - **f** describes the message function (the list will follow)
-- **msb** and **lsb** combined gives the length of the data to follow in the message. Attention - **msb** and **lsb* are 7-bit values (length=128*msb+lsb), do not threat as 8-bit values.  
+- **msb** and **lsb** combined gives the length of the data to follow in the message. Attention - **msb** and **lsb** are 7-bit values (length=128*msb+lsb), do not threat as 8-bit values.  
 At the end of the message, we have *checksum and $F7*.
 
 **s**-parameter
