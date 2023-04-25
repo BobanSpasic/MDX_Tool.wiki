@@ -5,7 +5,7 @@ Why hex numbers? Well, it goes pretty nice hand-in-hand with binary numbers.
 For example, let's take an 8-bit binary number 00001111. It translates to hex-number $0F, where the $0 comes from the upper nibble (0000), and the $F from the lower nibble (1111). An 16-bit binary number translates to 4-positions hex-number, like $A5B6.
 Another nice feature, the hex-numbers lines up for a nice-looking visual presentation.
 
-I'll use the program [ImHex](https://github.com/WerWolv/ImHex) here, because it has a nice feature - you can define your data structures, and ImHex will paint your structures in different colors, so it is easier to work with your binary files.
+I'll use the program [ImHex](https://github.com/WerWolv/ImHex) here, because it has a nice feature - you can define your data structures, and ImHex will paint your structures in different colors, so it is easier to work with your binary files. Be warned - ImHex crashes a lot when you write your own patterns, and you have errors inside the pattern.
 
 So, let's take a look at one VMEM file in ImHex:
 ![ImHex_VMEM_01](https://user-images.githubusercontent.com/68187526/234351451-e376dbea-30b1-4089-9bf9-a9a3de874b1c.jpg)
