@@ -29,3 +29,38 @@ Take a look at the following bank:
 The first voice seems to be OK, but the second one has missing bytes, and all the voices after that are misaligned.
 Insert so many bytes somewhere inside the 2nd voice, until you get the name of the 2nd voice aligned to the voice-name sub-block.
 Sure, the 2nd voice is corrupted, but there is a hope that the 3rd voice and the rest is reconstructed by this small operation.
+
+And here is my pattern script for ImHex:
+```
+//Yamaha DX7 Bank dump
+//Usual file extension is .syx
+
+struct VMEM_HEADER {
+  u8 SysEx;   //0xF0
+  u8 Yamaha;  //0x43
+  u8 Ch_S;
+  u8 F;		  //0x09
+  u8 MSB_7;   //7-bit MSB data size = 20
+  u8 LSB_7;   //7-bit LSB data size = 00
+};
+
+struct VOICE {
+  u8 data[118];
+  char voicename[10];
+};
+
+struct VMEM_FOOTER {
+  u8 Checksum;
+  u8 SysEx_End;  //0xF7
+};
+
+struct VMEM_FILE {
+  VMEM_HEADER header;
+  VOICE voices[32];
+  VMEM_FOOTER footer;
+};
+
+VMEM_FILE vmem @ 0x00;
+```
+Load your file, copy & paste my script into the pattern editor, and click on "Play" (little triangle under the console window).
+I still didn't figured out how to save and load my own patterns in ImHex, so I am also doing copy & paste to the pattern editor every time.
