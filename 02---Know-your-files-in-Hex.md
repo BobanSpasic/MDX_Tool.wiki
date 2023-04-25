@@ -12,7 +12,7 @@ So, let's take a look at one VMEM file in ImHex:
 
 You can arrange your view in ImHex as you like. In my screenshot, on the left side is the VMEM data, and on the right side is my pattern definition for a VMEM, which gives the nice, colorful painting of the data on the left pane.  
 In my pattern, I have defined the header and I have defined every voice in the VMEM as one block, where just the voice name is a separate sub-block.
-So, you can check the header for correctness. In the pattern struct in the right panel, you can see which values are to expected.
+So, you can check the header for correctness. In the pattern struct in the right panel, you can see which values are expected.
 The **sc** byte is usually $01, but it can also be anything up to $0F.
 
 So, which corruptions are we looking for:
